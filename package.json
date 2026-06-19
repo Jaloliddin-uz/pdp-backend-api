@@ -1,0 +1,11 @@
+{
+  "name": "pdpschool-api",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "json-server --host 0.0.0.0 --watch db.json --port $PORT",
+    "dev": "json-server --watch db.json --port 3000"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0"
+  }
+}

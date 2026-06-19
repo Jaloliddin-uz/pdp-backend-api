@@ -1,0 +1,20 @@
+{
+  "students": [
+    {
+      "class": "9-A",
+      "name": "Ali Valiyev",
+      "password": "1234",
+      "role": "student",
+      "Username": "Ali777"
+    }
+  ],
+  "teachers": [
+    {
+      "subject": "Matematika",
+      "name": "Aziz Karimov",
+      "password": "4321",
+      "role": "teacher",
+      "Username": "Aziz-Teacher"
+    }
+  ]
+}
